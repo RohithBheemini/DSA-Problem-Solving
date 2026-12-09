@@ -48,9 +48,9 @@ Output: 4
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41.7 MB  
-**Submitted:** 2026-12-09T17:05:47.944Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 44 MB (beats 90.75%)  
+**Submitted:** 2026-12-09T17:09:09.262Z  
 
 ```java
 class Solution {
@@ -64,7 +64,7 @@ class Solution {
         int low =0;
         int high=nums.length-1;
         int mid = low+(high-low)/2;
-        while(low<high){
+        while(low<=high){
             mid = low+(high-low)/2;
             
             if(nums[mid]==target){
@@ -79,6 +79,7 @@ class Solution {
         }
         if(target>nums[nums.length-1]) return nums.length;
         if(target<nums[0]) return 0;
+        if(nums[mid]<target) return mid+1;
         return mid;
     }
 }
