@@ -9,7 +9,7 @@ class Solution {
         int low =0;
         int high=nums.length-1;
         int mid = low+(high-low)/2;
-        while(low<high){
+        while(low<=high){
             mid = low+(high-low)/2;
             
             if(nums[mid]==target){
@@ -24,6 +24,7 @@ class Solution {
         }
         if(target>nums[nums.length-1]) return nums.length;
         if(target<nums[0]) return 0;
+        if(nums[mid]<target) return mid+1;
         return mid;
     }
 }
