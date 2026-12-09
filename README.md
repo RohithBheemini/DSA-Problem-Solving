@@ -48,3 +48,14 @@
 *Last updated: 2026-12-09* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0035-search-insert-position) |
+## Binary Search
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0035-search-insert-position) |
+<!---LeetCode Topics End-->
