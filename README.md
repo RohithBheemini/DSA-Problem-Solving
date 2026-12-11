@@ -48,3 +48,10 @@
 *Last updated: 2026-12-11* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0485-max-consecutive-ones](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0485-max-consecutive-ones) |
+<!---LeetCode Topics End-->
