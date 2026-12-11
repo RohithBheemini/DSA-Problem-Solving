@@ -17,7 +17,7 @@ class Solution {
         for(int i=0;i<nums.length;i++){
             if(cnt>lco) lco=cnt;
             if(nums[i]==0){
-                cnt=mid;
+                if(mid!=0) cnt=mid;
                 mid=0;
                 }
             if(nums[i]==1) mid++;
