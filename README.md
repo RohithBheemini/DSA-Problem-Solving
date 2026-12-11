@@ -48,3 +48,18 @@
 *Last updated: 2026-12-11* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0189-rotate-array) |
+## Math
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0189-rotate-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0189-rotate-array) |
+<!---LeetCode Topics End-->
