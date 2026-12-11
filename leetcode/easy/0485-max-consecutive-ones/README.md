@@ -38,8 +38,8 @@ Output: 2
 
 **Language:** Java  
 **Runtime:** 0 ms  
-**Memory:** 42 MB  
-**Submitted:** 2026-12-11T13:25:49.777Z  
+**Memory:** 41.8 MB  
+**Submitted:** 2026-12-11T13:31:12.553Z  
 
 ```java
 class Solution {
@@ -61,7 +61,7 @@ class Solution {
         for(int i=0;i<nums.length;i++){
             if(cnt>lco) lco=cnt;
             if(nums[i]==0){
-                cnt=mid;
+                if(mid!=0) cnt=mid;
                 mid=0;
                 }
             if(nums[i]==1) mid++;
