@@ -37,27 +37,15 @@ Output: 2
 ## Solution
 
 **Language:** Java  
-**Runtime:** 2 ms (beats 99.39%)  
-**Memory:** 51.6 MB (beats 93.82%)  
-**Submitted:** 2026-12-11T13:35:18.032Z  
+**Runtime:** 3 ms (beats 62.52%)  
+**Memory:** 52.3 MB (beats 10.20%)  
+**Submitted:** 2026-12-11T13:37:14.481Z  
 
 ```java
 class Solution {
     public int findMaxConsecutiveOnes(int[] nums) {
         int cnt=0;
         int mid=0;
-        if(nums.length==0) return 0;
-        if(nums.length==1){
-            if(nums[0]==0) return 0;
-            else return 1;
-        }
-        if(nums.length==2){
-            if(nums[0]==0 || nums[1]==0){
-                if(nums[0]==0 && nums[1]==0) return 0;
-                else return 1;
-            }
-            else return 2;
-        }
         for(int i=0;i<nums.length;i++){
             if(nums[i]==1) mid++;
             else mid=0;
