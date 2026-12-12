@@ -41,9 +41,9 @@ Explanation: The square root of 8 is 2.82842..., and since we round it down to t
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41.7 MB  
-**Submitted:** 2026-12-12T18:06:44.462Z  
+**Runtime:** 2 ms (beats 95.40%)  
+**Memory:** 42 MB (beats 79.11%)  
+**Submitted:** 2026-12-12T18:16:03.199Z  
 
 ```java
 class Solution {
@@ -53,19 +53,19 @@ class Solution {
         int mid=1;
         if(x==0) return 0;
         if(x==1) return 1;
-        while(l<r){
-            mid=(l+r)/2;
-            if(mid*mid==x){
+        while(l<=r){
+            mid=l+(r-l)/2;
+            if((long)mid*mid==x){
                 return mid;
             }
-            else if(mid*mid>x){
+            else if((long)mid*mid>x){
                 r=mid-1;
             }
             else{
                 l=mid+1;
             }
         }
-        return mid;
+        return r;
     }
 }
 ```
