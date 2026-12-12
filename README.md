@@ -49,3 +49,18 @@
 *Last updated: 2026-12-12* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0069-sqrtx) |
+## Binary Search
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0069-sqrtx) |
+<!---LeetCode Topics End-->
