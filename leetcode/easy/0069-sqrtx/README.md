@@ -42,14 +42,14 @@ Explanation: The square root of 8 is 2.82842..., and since we round it down to t
 
 **Language:** Java  
 **Runtime:** 2 ms (beats 95.40%)  
-**Memory:** 42 MB (beats 79.11%)  
-**Submitted:** 2026-12-12T18:16:03.199Z  
+**Memory:** 41.8 MB (beats 89.02%)  
+**Submitted:** 2026-12-12T18:18:16.825Z  
 
 ```java
 class Solution {
     public int mySqrt(int x) {
         int l=0;
-        int r=x;
+        int r=x/2;
         int mid=1;
         if(x==0) return 0;
         if(x==1) return 1;
