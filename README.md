@@ -49,3 +49,18 @@
 *Last updated: 2026-12-13* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## String
+|  |
+| ------- |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Stack
+|  |
+| ------- |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+<!---LeetCode Topics End-->
