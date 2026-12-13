@@ -28,7 +28,7 @@ Explanation: b is initially 3. We get 3 2nd time, hence b becomes 6.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T10:40:56.620Z  
+**Submitted:** 2026-12-13T10:44:18.383Z  
 
 ```java
 class Solution {
