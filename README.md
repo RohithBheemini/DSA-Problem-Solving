@@ -2,7 +2,7 @@
 
 # 🧠 Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-142-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-143-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-5_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-12--13--2026-green?style=for-the-badge)
 
@@ -16,16 +16,16 @@
 
 | Difficulty | Solved |
 |:---:|:---:|
-| 🟢 Easy | **54** |
+| 🟢 Easy | **55** |
 | 🟡 Medium | **11** |
 | 🔴 Hard | **0** |
-| **Total** | **142** |
+| **Total** | **143** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Java | **126** |
+| Java | **127** |
 | Python | **14** |
 | C++ | **2** |
 
@@ -49,18 +49,3 @@
 *Last updated: 2026-12-13* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## String
-|  |
-| ------- |
-| [1021-remove-outermost-parentheses](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/1021-remove-outermost-parentheses) |
-## Stack
-|  |
-| ------- |
-| [1021-remove-outermost-parentheses](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/1021-remove-outermost-parentheses) |
-## Bracket Sequences
-|  |
-| ------- |
-| [1021-remove-outermost-parentheses](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/1021-remove-outermost-parentheses) |
-<!---LeetCode Topics End-->
