@@ -66,7 +66,7 @@ Therefore, the answer is `NO`.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T12:04:27.813Z  
+**Submitted:** 2026-12-13T12:09:31.238Z  
 
 ```java
 import java.util.*;
@@ -82,7 +82,7 @@ class Codechef
 		Scanner sc = new Scanner(System.in);
 		String S=sc.nextLine();
 		String T=sc.nextLine();
-		for(int i=0;i<S.length()-T.length();i++){
+		for(int i=0;i<=S.length()-T.length();i++){
 		    if(S.substring(i,i+T.length()).equals(T)){
 		        flag=true;
 		        break;
