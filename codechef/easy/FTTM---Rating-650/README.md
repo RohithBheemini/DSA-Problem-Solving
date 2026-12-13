@@ -66,7 +66,7 @@ Therefore, the answer is `NO`.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T12:04:16.719Z  
+**Submitted:** 2026-12-13T12:04:27.813Z  
 
 ```java
 import java.util.*;
