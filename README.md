@@ -49,3 +49,18 @@
 *Last updated: 2026-12-13* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## String
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/1021-remove-outermost-parentheses) |
+## Stack
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/1021-remove-outermost-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/1021-remove-outermost-parentheses) |
+<!---LeetCode Topics End-->
