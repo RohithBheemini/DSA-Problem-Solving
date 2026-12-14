@@ -1,6 +1,6 @@
 class Solution {
     public int myAtoi(String s) {
-        int num=0;
+        long num=0;
         boolean flag=false;
         boolean numflag=false;
         int positive=1;
@@ -43,8 +43,8 @@ class Solution {
             }
         }
         if(positive==0){
-            return -num;
+            return (int)-num;
         } 
-        return num;
+        return (int)num;
     }
 }
