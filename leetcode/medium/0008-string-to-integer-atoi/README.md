@@ -114,14 +114,14 @@ Reading stops at the first non-digit character 'w'.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41.5 MB  
-**Submitted:** 2026-12-14T17:05:25.062Z  
+**Runtime:** 2 ms (beats 99.53%)  
+**Memory:** 43.6 MB (beats 6.71%)  
+**Submitted:** 2026-12-14T17:07:55.032Z  
 
 ```java
 class Solution {
     public int myAtoi(String s) {
-        int num=0;
+        long num=0;
         boolean flag=false;
         boolean numflag=false;
         int positive=1;
@@ -164,9 +164,9 @@ class Solution {
             }
         }
         if(positive==0){
-            return -num;
+            return (int)-num;
         } 
-        return num;
+        return (int)num;
     }
 }
 ```
