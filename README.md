@@ -54,6 +54,7 @@
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0013-roman-to-integer) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Stack
 |  |
@@ -63,4 +64,12 @@
 |  |
 | ------- |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Hash Table
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0013-roman-to-integer) |
+## Math
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
