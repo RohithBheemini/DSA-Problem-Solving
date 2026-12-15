@@ -49,3 +49,26 @@
 *Last updated: 2026-12-14* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/2427-number-of-common-factors) |
+## Enumeration
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/2427-number-of-common-factors) |
+## Number Theory
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/2427-number-of-common-factors) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/2427-number-of-common-factors) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/2427-number-of-common-factors) |
+<!---LeetCode Topics End-->
