@@ -54,6 +54,7 @@
 ## Math
 |  |
 | ------- |
+| [0263-ugly-number](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0263-ugly-number) |
 | [2427-number-of-common-factors](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/2427-number-of-common-factors) |
 ## Enumeration
 |  |
