@@ -53,3 +53,14 @@
 *Last updated: 2026-12-16* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0066-plus-one](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0066-plus-one) |
+## Math
+|  |
+| ------- |
+| [0066-plus-one](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0066-plus-one) |
+<!---LeetCode Topics End-->
