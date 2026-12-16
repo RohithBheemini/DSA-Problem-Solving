@@ -1,10 +1,12 @@
 <div align="center">
 
-# 🧠 Coding Solutions
+<img src="https://images.weserv.nl/?url=github.com/PushMyCode-HQ.png&w=140&h=140&mask=corners&mrad=28" width="70" height="70" alt="PushMyCode Logo" />
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-148-blue?style=for-the-badge)
-![Streak](https://img.shields.io/badge/Streak-6_days-orange?style=for-the-badge)
-![Last Synced](https://img.shields.io/badge/Last_Synced-12--14--2026-green?style=for-the-badge)
+# Coding Solutions
+
+![Total Solved](https://img.shields.io/badge/Total_Solved-149-blue?style=for-the-badge)
+![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
+![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--16-green?style=for-the-badge)
 
 > 🚀 Auto-synced by [**PushMyCode**](https://github.com/PushMyCode-HQ) — solve it, forget it, it's on GitHub.
 
@@ -16,16 +18,16 @@
 
 | Difficulty | Solved |
 |:---:|:---:|
-| 🟢 Easy | **57** |
+| 🟢 Easy | **58** |
 | 🟡 Medium | **13** |
 | 🔴 Hard | **0** |
-| **Total** | **148** |
+| **Total** | **149** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Java | **132** |
+| Java | **133** |
 | Python | **14** |
 | C++ | **2** |
 
@@ -39,6 +41,8 @@
 │   └── hard/
 ├── hackerrank/
 ├── codechef/
+├── codeforces/
+├── codingninjas/
 └── gfg/
 ```
 
@@ -46,30 +50,6 @@
 
 <div align="center">
 
-*Last updated: 2026-12-14* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
+*Last updated: 2026-12-16* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Math
-|  |
-| ------- |
-| [0263-ugly-number](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0263-ugly-number) |
-| [2427-number-of-common-factors](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/2427-number-of-common-factors) |
-## Enumeration
-|  |
-| ------- |
-| [2427-number-of-common-factors](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/2427-number-of-common-factors) |
-## Number Theory
-|  |
-| ------- |
-| [2427-number-of-common-factors](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/2427-number-of-common-factors) |
-## Euclidean Algorithm
-|  |
-| ------- |
-| [2427-number-of-common-factors](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/2427-number-of-common-factors) |
-## Greatest Common Divisor
-|  |
-| ------- |
-| [2427-number-of-common-factors](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/2427-number-of-common-factors) |
-<!---LeetCode Topics End-->
