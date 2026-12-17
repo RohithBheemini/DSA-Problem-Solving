@@ -63,4 +63,8 @@
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0066-plus-one) |
+## Linked List
+|  |
+| ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0083-remove-duplicates-from-sorted-list) |
 <!---LeetCode Topics End-->
