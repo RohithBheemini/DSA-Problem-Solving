@@ -4,7 +4,7 @@
 
 # Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-171-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-172-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-6_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--21-green?style=for-the-badge)
 
@@ -18,16 +18,16 @@
 
 | Difficulty | Solved |
 |:---:|:---:|
-| 🟢 Easy | **79** |
+| 🟢 Easy | **80** |
 | 🟡 Medium | **14** |
 | 🔴 Hard | **0** |
-| **Total** | **171** |
+| **Total** | **172** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Java | **155** |
+| Java | **156** |
 | Python | **14** |
 | C++ | **2** |
 
@@ -53,18 +53,3 @@
 *Last updated: 2026-12-21* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [0088-merge-sorted-array](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0088-merge-sorted-array) |
-## Two Pointers
-|  |
-| ------- |
-| [0088-merge-sorted-array](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0088-merge-sorted-array) |
-## Sorting
-|  |
-| ------- |
-| [0088-merge-sorted-array](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0088-merge-sorted-array) |
-<!---LeetCode Topics End-->
