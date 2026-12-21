@@ -53,3 +53,14 @@
 *Last updated: 2026-12-21* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Linked List
+|  |
+| ------- |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+## Math
+|  |
+| ------- |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+<!---LeetCode Topics End-->
