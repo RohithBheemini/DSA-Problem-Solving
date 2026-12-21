@@ -40,9 +40,9 @@ Output: 0
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41.6 MB  
-**Submitted:** 2026-12-21T17:30:32.572Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 42.5 MB (beats 15.90%)  
+**Submitted:** 2026-12-21T18:16:56.923Z  
 
 ```java
 /**
@@ -57,26 +57,18 @@ Output: 0
  */
 class Solution {
     public int getDecimalValue(ListNode head) {
-        long num=0;
-        ListNode temp=head;
-        if(head==null) return 0;
-        if(head.next==null) return head.val;
-        while(temp!=null){
-            num=num*10+temp.val;
-            temp=temp.next;
+        int num = 0;
+        ListNode temp = head;
+        if (head == null)
+            return 0;
+        if (head.next == null)
+            return head.val;
+        while (temp != null) {
+            num = num *2 + temp.val;
+            temp = temp.next;
         }
-        long k=2;
-        long n=num%10;
-        long dec=0;
-        if(n==1) dec+=1;
-        num/=10;
-        while(num>0){
-            n=num%10;
-            dec+=n*k;
-            num/=10;
-            k*=2;
-        }
-        return (int)dec;
+        
+        return num;
     }
 }
 ```
