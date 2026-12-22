@@ -53,3 +53,10 @@
 *Last updated: 2026-12-22* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Linked List
+|  |
+| ------- |
+| [0237-delete-node-in-a-linked-list](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0237-delete-node-in-a-linked-list) |
+<!---LeetCode Topics End-->
