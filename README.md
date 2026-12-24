@@ -4,7 +4,7 @@
 
 # Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-183-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-185-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--24-green?style=for-the-badge)
 
@@ -19,15 +19,15 @@
 | Difficulty | Solved |
 |:---:|:---:|
 | 🟢 Easy | **89** |
-| 🟡 Medium | **16** |
+| 🟡 Medium | **18** |
 | 🔴 Hard | **0** |
-| **Total** | **183** |
+| **Total** | **185** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Java | **167** |
+| Java | **169** |
 | Python | **14** |
 | C++ | **2** |
 
@@ -53,15 +53,3 @@
 *Last updated: 2026-12-24* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Linked List
-|  |
-| ------- |
-| [0206-reverse-linked-list](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0206-reverse-linked-list) |
-| [0328-odd-even-linked-list](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0328-odd-even-linked-list) |
-## Recursion
-|  |
-| ------- |
-| [0206-reverse-linked-list](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0206-reverse-linked-list) |
-<!---LeetCode Topics End-->
