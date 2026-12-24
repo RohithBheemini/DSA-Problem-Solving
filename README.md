@@ -53,3 +53,14 @@
 *Last updated: 2026-12-24* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0206-reverse-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0206-reverse-linked-list) |
+<!---LeetCode Topics End-->
