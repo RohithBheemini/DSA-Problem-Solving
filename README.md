@@ -53,3 +53,14 @@
 *Last updated: 2026-12-27* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Linked List
+|  |
+| ------- |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+## Two Pointers
+|  |
+| ------- |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+<!---LeetCode Topics End-->
