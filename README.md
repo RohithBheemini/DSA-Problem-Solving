@@ -4,7 +4,7 @@
 
 # Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-188-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-189-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--27-green?style=for-the-badge)
 
@@ -19,15 +19,15 @@
 | Difficulty | Solved |
 |:---:|:---:|
 | 🟢 Easy | **91** |
-| 🟡 Medium | **19** |
+| 🟡 Medium | **20** |
 | 🔴 Hard | **0** |
-| **Total** | **188** |
+| **Total** | **189** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Java | **172** |
+| Java | **173** |
 | Python | **14** |
 | C++ | **2** |
 
@@ -53,18 +53,3 @@
 *Last updated: 2026-12-27* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Math
-|  |
-| ------- |
-| [3894-traffic-signal-color](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/3894-traffic-signal-color) |
-## String
-|  |
-| ------- |
-| [3894-traffic-signal-color](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/3894-traffic-signal-color) |
-## Simulation
-|  |
-| ------- |
-| [3894-traffic-signal-color](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/3894-traffic-signal-color) |
-<!---LeetCode Topics End-->
