@@ -4,7 +4,7 @@
 
 # Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-187-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-188-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--27-green?style=for-the-badge)
 
@@ -18,16 +18,16 @@
 
 | Difficulty | Solved |
 |:---:|:---:|
-| 🟢 Easy | **90** |
+| 🟢 Easy | **91** |
 | 🟡 Medium | **19** |
 | 🔴 Hard | **0** |
-| **Total** | **187** |
+| **Total** | **188** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Java | **171** |
+| Java | **172** |
 | Python | **14** |
 | C++ | **2** |
 
@@ -53,18 +53,3 @@
 *Last updated: 2026-12-27* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Linked List
-|  |
-| ------- |
-| [0445-add-two-numbers-ii](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0445-add-two-numbers-ii) |
-## Math
-|  |
-| ------- |
-| [0445-add-two-numbers-ii](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0445-add-two-numbers-ii) |
-## Stack
-|  |
-| ------- |
-| [0445-add-two-numbers-ii](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0445-add-two-numbers-ii) |
-<!---LeetCode Topics End-->
