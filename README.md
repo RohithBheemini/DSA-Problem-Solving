@@ -4,7 +4,7 @@
 
 # Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-195-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-196-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--31-green?style=for-the-badge)
 
@@ -18,16 +18,16 @@
 
 | Difficulty | Solved |
 |:---:|:---:|
-| 🟢 Easy | **95** |
+| 🟢 Easy | **96** |
 | 🟡 Medium | **22** |
 | 🔴 Hard | **0** |
-| **Total** | **195** |
+| **Total** | **196** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Java | **179** |
+| Java | **180** |
 | Python | **14** |
 | C++ | **2** |
 
@@ -53,14 +53,3 @@
 *Last updated: 2026-12-31* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Linked List
-|  |
-| ------- |
-| [0061-rotate-list](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0061-rotate-list) |
-## Two Pointers
-|  |
-| ------- |
-| [0061-rotate-list](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0061-rotate-list) |
-<!---LeetCode Topics End-->
