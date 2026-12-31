@@ -77,9 +77,9 @@ Explanation: The two lists do not intersect, so return null.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 42.1 MB  
-**Submitted:** 2026-12-31T16:54:56.789Z  
+**Runtime:** 1 ms (beats 99.93%)  
+**Memory:** 53.1 MB (beats 6.77%)  
+**Submitted:** 2026-12-31T16:55:01.644Z  
 
 ```java
 /**
@@ -103,7 +103,7 @@ public class Solution {
             if(t1==null) t1=headB;
             else t1=t1.next;
             if(t2==null) t2=headA;
-            elset2=t2.next;
+            else t2=t2.next;
         }
         return t1;
     }
