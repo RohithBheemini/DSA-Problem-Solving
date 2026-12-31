@@ -4,7 +4,7 @@
 
 # Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-190-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-192-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--31-green?style=for-the-badge)
 
@@ -18,16 +18,16 @@
 
 | Difficulty | Solved |
 |:---:|:---:|
-| 🟢 Easy | **92** |
+| 🟢 Easy | **94** |
 | 🟡 Medium | **20** |
 | 🔴 Hard | **0** |
-| **Total** | **190** |
+| **Total** | **192** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Java | **174** |
+| Java | **176** |
 | Python | **14** |
 | C++ | **2** |
 
@@ -53,18 +53,3 @@
 *Last updated: 2026-12-31* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Hash Table
-|  |
-| ------- |
-| [0160-intersection-of-two-linked-lists](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0160-intersection-of-two-linked-lists) |
-## Linked List
-|  |
-| ------- |
-| [0160-intersection-of-two-linked-lists](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0160-intersection-of-two-linked-lists) |
-## Two Pointers
-|  |
-| ------- |
-| [0160-intersection-of-two-linked-lists](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0160-intersection-of-two-linked-lists) |
-<!---LeetCode Topics End-->
