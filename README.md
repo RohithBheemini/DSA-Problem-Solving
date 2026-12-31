@@ -53,3 +53,14 @@
 *Last updated: 2026-12-31* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Linked List
+|  |
+| ------- |
+| [0061-rotate-list](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0061-rotate-list) |
+## Two Pointers
+|  |
+| ------- |
+| [0061-rotate-list](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0061-rotate-list) |
+<!---LeetCode Topics End-->
