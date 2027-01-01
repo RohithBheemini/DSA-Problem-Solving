@@ -4,7 +4,7 @@
 
 # Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-201-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-203-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-2_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-2027--01--01-green?style=for-the-badge)
 
@@ -18,16 +18,16 @@
 
 | Difficulty | Solved |
 |:---:|:---:|
-| 🟢 Easy | **101** |
+| 🟢 Easy | **103** |
 | 🟡 Medium | **22** |
 | 🔴 Hard | **0** |
-| **Total** | **201** |
+| **Total** | **203** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Java | **185** |
+| Java | **187** |
 | Python | **14** |
 | C++ | **2** |
 
@@ -53,18 +53,3 @@
 *Last updated: 2027-01-01* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [0219-contains-duplicate-ii](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0219-contains-duplicate-ii) |
-## Hash Table
-|  |
-| ------- |
-| [0219-contains-duplicate-ii](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0219-contains-duplicate-ii) |
-## Sliding Window
-|  |
-| ------- |
-| [0219-contains-duplicate-ii](https://github.com/RohithBheemini/DSA-Problem-Solving/tree/master/0219-contains-duplicate-ii) |
-<!---LeetCode Topics End-->
