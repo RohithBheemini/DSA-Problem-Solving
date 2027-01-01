@@ -5,11 +5,9 @@ public class Solution extends VersionControl {
     public int firstBadVersion(int n) {
         int low=0;
         int high=n;
-        int first=0;
         while(low<=high){
             int mid=low+(high-low)/2;
             if(isBadVersion(mid)){
-                first=mid;
                 high=mid-1;
             }
             else{
